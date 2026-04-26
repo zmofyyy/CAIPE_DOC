@@ -1,0 +1,16 @@
+[book]
+title = "CAIPE Source Code Deep Dive"
+description = "Community AI Platform Engineering Source Code Deep Dive — Comprehensive analysis of multi-agent architecture, A2A protocol, MCP tool ecosystem, knowledge base retrieval, and system deployment"
+authors = ["CNOE Contributors"]
+language = "en"
+
+[output.html]
+default-theme = "navy"
+mathjax-support = false
+additional-css = ["css/custom.css"]
+git-repository-url = "https://github.com/cnoe-io/ai-platform-engineering"
+edit-url = "https://github.com/cnoe-io/ai-platform-engineering/edit/main/caipe-source-book-en/src/"
+
+[preprocessor.search]
+optional = true
+skip_on_error = true

@@ -1,0 +1,17 @@
+[book]
+title = "CAIPE 源码深度解析"
+description = "Community AI Platform Engineering 源码深度解析 — 基于 Python 源码全面剖析多智能体架构、A2A 协议、MCP 工具生态、知识库检索、系统部署"
+authors = ["CNOE Contributors"]
+language = "zh-CN"
+
+[output.html]
+default-theme = "navy"
+curly-quotes = true
+mathjax-support = false
+additional-css = ["css/custom.css"]
+git-repository-url = "https://github.com/cnoe-io/ai-platform-engineering"
+edit-url = "https://github.com/cnoe-io/ai-platform-engineering/edit/main/caipe-source-book/src/"
+
+[preprocessor.search]
+optional = true
+skip_on_error = true
